@@ -1,0 +1,174 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\gui.cxx||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:gui.cxx||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\scene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:scene.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\scene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:scene.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\gui.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:gui.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\ppc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:ppc.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\TM.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:TM.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\TM.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:TM.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\M33.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:M33.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|D:\\purdue\\cs334\\Assignment2\\graphicsProject\\V3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{25615035-3AF2-42FC-967B-63AD88A4EECE}|cs535.vcxproj|solutionrelative:V3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TM.h",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\TM.h",
+              "RelativeDocumentMoniker": "TM.h",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\TM.h",
+              "RelativeToolTip": "TM.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-13T18:09:24.703Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "TM.cpp",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\TM.cpp",
+              "RelativeDocumentMoniker": "TM.cpp",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\TM.cpp",
+              "RelativeToolTip": "TM.cpp",
+              "ViewState": "AgIAAPAAAAAAAAAAAAAuwBMBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-13T18:09:25.449Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "V3.cpp",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\V3.cpp",
+              "RelativeDocumentMoniker": "V3.cpp",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\V3.cpp",
+              "RelativeToolTip": "V3.cpp",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAAANQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-13T18:16:06.243Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "gui.cxx",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\gui.cxx",
+              "RelativeDocumentMoniker": "gui.cxx",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\gui.cxx",
+              "RelativeToolTip": "gui.cxx",
+              "ViewState": "AgIAAIEAAAAAAAAAAAAAAJYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-14T01:45:28.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "scene.cpp",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\scene.cpp",
+              "RelativeDocumentMoniker": "scene.cpp",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\scene.cpp",
+              "RelativeToolTip": "scene.cpp",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-09-13T21:15:47.899Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "M33.h",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\M33.h",
+              "RelativeDocumentMoniker": "M33.h",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\M33.h",
+              "RelativeToolTip": "M33.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-13T18:20:18.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ppc.h",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\ppc.h",
+              "RelativeDocumentMoniker": "ppc.h",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\ppc.h",
+              "RelativeToolTip": "ppc.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-12T19:08:46.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "gui.h",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\gui.h",
+              "RelativeDocumentMoniker": "gui.h",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\gui.h",
+              "RelativeToolTip": "gui.h",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAkAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-14T01:45:26.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "scene.h",
+              "DocumentMoniker": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\scene.h",
+              "RelativeDocumentMoniker": "scene.h",
+              "ToolTip": "D:\\purdue\\cs334\\Assignment2\\graphicsProject\\scene.h",
+              "RelativeToolTip": "scene.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2025-09-25T21:26:29.701Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
